@@ -1,0 +1,6 @@
+2026-12-14 20:44:34.828816+05:30 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "MONTHLY_LIMIT" not found; SQL statement:
+select * from monthly_limit [42102-232]
+2026-12-14 22:26:23.874857+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TRANSACTION" not found; SQL statement:
+select * from transaction [42102-232]
