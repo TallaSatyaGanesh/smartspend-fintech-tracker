@@ -11,6 +11,8 @@ A full-stack **Spring Boot 3 + Embedded H2 + Tailwind/Chart.js** FinTech Expense
   - `service/` — **Interface-driven Services**: `TransactionService`, `BudgetService`, `AnalyticsService`, `StatementExportService` and their implementations.
   - `dto/` — Typed DTO records (`DashboardResponse`, `BudgetStatusDto`, `TransactionResponse`, `AlertConfigDto`).
   - `controller/` — `FinTechController` & `AlertController`.
+ 
+    
 
 ## Running the App (Port 8081)
 ```bash
