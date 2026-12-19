@@ -14,6 +14,8 @@ A full-stack **Spring Boot 3 + Embedded H2 + Tailwind/Chart.js** FinTech Expense
  
     
 
+
+
 ## Running the App (Port 8081)
 ```bash
 mvn spring-boot:run
