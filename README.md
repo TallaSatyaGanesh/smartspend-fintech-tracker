@@ -26,3 +26,5 @@ Whenever a recorded expense causes a category's monthly spend (or the optional G
 1. `AlertEvaluationService` raises a `BudgetAlertEvent`.
 2. `EmailBudgetAlertNotifier` sends an HTML + plain-text email via SMTP and records an `AlertLog`.
 3. Configure SMTP credentials either via `src/main/resources/application.properties` (or environment variables `MAIL_HOST`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `ALERT_RECIPIENT`) or directly in the **Email Alert Automation** panel on the dashboard.
+
+
